@@ -1,0 +1,178 @@
+.contact {
+    padding: 30px 0px;
+
+    &-title {
+        font-size: 40px;
+        line-height: 48px;
+        font-weight: 500;
+        color: #111333;
+        text-align: center;
+        padding-bottom: 60px;
+        margin: 0 auto;
+        width: 90%;
+    }
+
+    &-form {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-gap: 40px;
+    }
+
+    &-form-left-map {
+        padding-top: 30px;
+    }
+
+    &-form-left-info {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+
+        &-title {
+            font-size: 18px;
+            font-weight: 400;
+            color: #111333;
+            display: flex;
+            align-items: start;
+            gap: 10px;
+
+            svg {
+                color: #E8A901;
+            }
+        }
+    }
+
+    &-form-right {
+        &-info {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            &-title {
+                font-size: 28px;
+                font-weight: 400;
+                color: #111333;
+            }
+
+            &-text {
+                font-size: 18px;
+                font-weight: 500;
+                color: #111333;
+                padding-bottom: 60px;
+            }
+        }
+
+        &-massage {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            padding-top: 10px;
+            
+            label {
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                color: rgb(73, 73, 73);
+
+                input {
+                    padding: 18px;
+                    border: 1px solid #aaa8;
+                    border-radius: 4px;
+                    outline: none;
+                }
+
+                textarea {
+                    height: 100px;
+                    border: 1px solid #aaa8;
+                    outline: none;
+                    resize: vertical;
+                    padding: 18px;
+                    border-radius: 4px;
+                }
+            }
+
+            button {
+                padding: 12px;
+                color: white;
+                font-size: 16px;
+                background-color: #111333;
+                border: 1px solid #111333;
+                border-radius: 4px;
+            }
+        }
+    }
+
+    @media (max-width:1200px) {
+        &-form-right-info-title {
+            font-size: 18px;
+        }
+
+        &-form-right-info-text {
+            font-size: 16px;
+        }
+
+        &-form-left-info-title {
+            font-size: 14px;
+            line-height: 20px;
+        }
+
+        &-form-right-massage label input {
+            padding: 10px;
+        }
+    }
+
+    @media (max-width:950px) {
+        &-form {
+            grid-gap: 20px;
+        }
+
+        &-title {
+            width: 100%;
+        }
+    }
+
+    @media (max-width:800px) {
+        &-form {
+            grid-template-columns: 1fr;
+        }
+
+        &-form-right-info-text {
+            padding-bottom: 10px;
+        }
+
+        &-form-right-info {
+            gap: 5px;
+        }
+
+        &-form-right-info-text {
+            padding-bottom: 10px;
+        }
+
+        .contact-form-right-massage label {
+            font-size: 14px;
+            gap: 4px;
+        }
+    }
+
+    @media (max-width:590px) {
+        padding: 10px 0px 10px;
+
+        &-title {
+            font-size: 19px;
+            font-weight: 400;
+            line-height: 26px;
+            padding-bottom: 10px;
+        }
+
+        &-form-right-massage {
+            gap: 10px;
+        }
+    }
+
+    @media (max-width:400px) {
+        &-title {
+            font-size: 18px;
+            line-height: 20px;
+        }
+    }
+
+}
